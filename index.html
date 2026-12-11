@@ -1,0 +1,514 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sakura — Japanese Fine Dining. Descubre la auténtica gastronomía japonesa.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#101010">
+
+    <title>Sakura | Japanese Fine Dining</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23bc002d'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-size='65' fill='white'%3E桜%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">桜</span>
+                <span class="logo-text">
+                    SAKURA
+                    <small>JAPANESE FINE DINING</small>
+                </span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active" data-i18n="navHome">Inicio</a></li>
+                <li><a href="#story" data-i18n="navStory">Historia</a></li>
+                <li><a href="#menu" data-i18n="navMenu">Carta</a></li>
+                <li><a href="#gallery" data-i18n="navGallery">Galería</a></li>
+                <li><a href="#reservation" data-i18n="navReservation">Reservas</a></li>
+                <li><a href="#contact" data-i18n="navContact">Contacto</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="languages" aria-label="Language">
+                    <button type="button" class="lang-btn active" data-lang="es">ES</button>
+                    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+                    <button type="button" class="lang-btn" data-lang="en">EN</button>
+                </div>
+
+                <button type="button" class="menu-toggle" id="menu-toggle"
+                    aria-label="Menú" aria-expanded="false" aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="eyebrow" data-i18n="heroLabel">
+                    AUTÉNTICA COCINA JAPONESA
+                </span>
+
+                <h1>Sakura<span>.</span></h1>
+
+                <p data-i18n="heroDesc">
+                    Un viaje a través de los verdaderos sabores de Japón.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary" data-i18n="exploreMenu">
+                        Descubrir la carta
+                    </a>
+
+                    <a href="#story" class="btn btn-outline" data-i18n="ourStory">
+                        Nuestra historia
+                    </a>
+                </div>
+
+                <div class="hero-detail">
+                    <span>日本料理</span>
+                    <span class="hero-line"></span>
+                    <span data-i18n="heroDetail">Tradición · Arte · Sabor</span>
+                </div>
+
+            </div>
+
+            <a href="#story" class="scroll-down" aria-label="Scroll">
+                <span></span>
+            </a>
+
+            <span class="hero-japanese" aria-hidden="true">桜</span>
+
+        </section>
+
+        <!-- STORY -->
+
+        <section class="story section" id="story">
+
+            <div class="container story-grid">
+
+                <div class="story-image reveal">
+                    <img src="images/story.webp"
+                        alt="Restaurante japonés tradicional"
+                        loading="lazy">
+
+                    <div class="image-stamp">
+                        <span>桜</span>
+                        <small>SAKURA</small>
+                    </div>
+                </div>
+
+                <div class="story-content reveal">
+
+                    <span class="eyebrow" data-i18n="storyLabel">
+                        NUESTRA ESENCIA
+                    </span>
+
+                    <h2 data-i18n="storyTitle">
+                        Más que un restaurante.
+                    </h2>
+
+                    <div class="red-line"></div>
+
+                    <p data-i18n="storyP1">
+                        Sakura es un homenaje a la gastronomía japonesa, donde la tradición, la técnica y los ingredientes frescos se unen para crear una experiencia única.
+                    </p>
+
+                    <p data-i18n="storyP2">
+                        Cada plato cuenta una historia. Cada detalle refleja la belleza de la cultura japonesa y el respeto por sus tradiciones.
+                    </p>
+
+                    <div class="values">
+
+                        <div class="value">
+                            <span class="value-symbol">伝</span>
+                            <h3 data-i18n="value1">Tradición</h3>
+                            <p data-i18n="value1Desc">Siglos de arte culinario.</p>
+                        </div>
+
+                        <div class="value">
+                            <span class="value-symbol">質</span>
+                            <h3 data-i18n="value2">Calidad</h3>
+                            <p data-i18n="value2Desc">Ingredientes seleccionados.</p>
+                        </div>
+
+                        <div class="value">
+                            <span class="value-symbol">和</span>
+                            <h3 data-i18n="value3">Armonía</h3>
+                            <p data-i18n="value3Desc">Equilibrio en cada detalle.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MENU -->
+
+        <section class="menu-section section" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="eyebrow" data-i18n="menuLabel">NUESTRA CARTA</span>
+
+                    <h2 data-i18n="menuTitle">Platos de autor</h2>
+
+                    <div class="red-line"></div>
+
+                    <p data-i18n="menuDesc">
+                        Una selección de los mejores sabores de Japón.
+                    </p>
+                </div>
+
+                <div class="menu-filters" id="menu-filters">
+
+                    <button type="button" class="filter-btn active"
+                        data-category="all" data-i18n="all">Todos</button>
+
+                    <button type="button" class="filter-btn"
+                        data-category="sushi" data-i18n="sushi">Sushi</button>
+
+                    <button type="button" class="filter-btn"
+                        data-category="ramen" data-i18n="ramen">Ramen</button>
+
+                    <button type="button" class="filter-btn"
+                        data-category="hot" data-i18n="hot">Platos calientes</button>
+
+                    <button type="button" class="filter-btn"
+                        data-category="desserts" data-i18n="desserts">Postres</button>
+
+                </div>
+
+                <div class="menu-grid" id="menu-grid"></div>
+
+                <noscript>
+                    <p class="menu-note">Activa JavaScript para consultar la carta interactiva.</p>
+                </noscript>
+
+                <p class="menu-note" data-i18n="menuNote">
+                    Consulta con nuestro equipo sobre alérgenos e intolerancias.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- QUOTE -->
+
+        <section class="quote-section">
+
+            <div class="container reveal">
+
+                <span class="quote-symbol">一期一会</span>
+
+                <h2 data-i18n="quote">
+                    Cada encuentro es irrepetible.
+                </h2>
+
+                <p data-i18n="quoteDesc">
+                    La filosofía japonesa de apreciar cada momento.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- GALLERY -->
+
+        <section class="gallery-section section" id="gallery">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow" data-i18n="galleryLabel">
+                        GALERÍA
+                    </span>
+
+                    <h2 data-i18n="galleryTitle">Momentos Sakura</h2>
+
+                    <div class="red-line"></div>
+
+                    <p data-i18n="galleryDesc">
+                        Un universo de sabores, cultura y belleza.
+                    </p>
+
+                </div>
+
+                <div class="gallery-grid reveal">
+
+                    <button type="button" class="gallery-item" data-index="0">
+                        <img src="images/gallery1.webp" alt="Interior japonés" loading="lazy">
+                        <span class="gallery-caption" data-i18n="gallery1">Nuestro espacio</span>
+                        <span class="gallery-zoom" aria-hidden="true">+</span>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-index="1">
+                        <img src="images/gallery2.webp" alt="Monte Fuji" loading="lazy">
+                        <span class="gallery-caption" data-i18n="gallery2">La belleza de Japón</span>
+                        <span class="gallery-zoom" aria-hidden="true">+</span>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-index="2">
+                        <img src="images/gallery3.webp" alt="Té matcha" loading="lazy">
+                        <span class="gallery-caption" data-i18n="gallery3">El ritual del té</span>
+                        <span class="gallery-zoom" aria-hidden="true">+</span>
+                    </button>
+
+                    <button type="button" class="gallery-item" data-index="3">
+                        <img src="images/gallery4.webp" alt="Puerta torii japonesa" loading="lazy">
+                        <span class="gallery-caption" data-i18n="gallery4">Tradición japonesa</span>
+                        <span class="gallery-zoom" aria-hidden="true">+</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RESERVATION -->
+
+        <section class="reservation-section section" id="reservation">
+
+            <div class="container reservation-grid">
+
+                <div class="reservation-info reveal">
+
+                    <span class="eyebrow" data-i18n="reservationLabel">
+                        RESERVAS
+                    </span>
+
+                    <h2 data-i18n="reservationTitle">Reserva tu mesa.</h2>
+
+                    <div class="red-line"></div>
+
+                    <p data-i18n="reservationDesc">
+                        Disfruta de una experiencia gastronómica japonesa inolvidable.
+                    </p>
+
+                    <div class="opening-hours">
+
+                        <h3 data-i18n="hours">Horario</h3>
+
+                        <div class="hours-row">
+                            <span data-i18n="days">Martes — Domingo</span>
+                            <strong>13:00 – 23:00</strong>
+                        </div>
+
+                        <div class="hours-row">
+                            <span data-i18n="monday">Lunes</span>
+                            <strong data-i18n="closed">Cerrado</strong>
+                        </div>
+
+                    </div>
+
+                    <span class="reservation-kanji" aria-hidden="true">おもてなし</span>
+
+                </div>
+
+                <form class="reservation-form reveal" id="reservation-form">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="name" data-i18n="name">Nombre completo</label>
+                            <input type="text" id="name" name="name"
+                                autocomplete="name" maxlength="100" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-i18n="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email"
+                                autocomplete="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date" data-i18n="date">Fecha</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time" data-i18n="time">Hora</label>
+                            <select id="time" name="time" required></select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="guests" data-i18n="guests">Número de personas</label>
+
+                            <select id="guests" name="guests" required>
+                                <option value="1">1</option>
+                                <option value="2" selected>2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="request" data-i18n="request">Peticiones especiales</label>
+                            <textarea id="request" name="request" rows="3" maxlength="500"></textarea>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn"
+                        data-i18n="submit">
+                        Reservar ahora
+                    </button>
+
+                    <p class="demo-note" data-i18n="demoNote">
+                        Formulario de demostración. No realiza reservas reales.
+                    </p>
+
+                    <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section class="contact-section section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow" data-i18n="contactLabel">CONTACTO</span>
+
+                    <h2 data-i18n="contactTitle">Descubre Sakura</h2>
+
+                    <div class="red-line"></div>
+
+                </div>
+
+                <div class="contact-grid reveal">
+
+                    <div class="contact-card">
+                        <span class="contact-symbol">地</span>
+                        <h3 data-i18n="location">Ubicación</h3>
+                        <p>Madrid, España</p>
+                        <small data-i18n="demoLocation">Ubicación ilustrativa</small>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-symbol">時</span>
+                        <h3 data-i18n="hours">Horario</h3>
+                        <p data-i18n="days">Martes — Domingo</p>
+                        <small>13:00 – 23:00</small>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-symbol">席</span>
+                        <h3 data-i18n="navReservation">Reservas</h3>
+                        <a href="#reservation" data-i18n="reservationTitle">Reserva tu mesa.</a>
+                        <small data-i18n="demoProject">Proyecto de demostración</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">桜</span>
+                <span class="logo-text">
+                    SAKURA
+                    <small>JAPANESE FINE DINING</small>
+                </span>
+            </a>
+
+            <p data-i18n="footerText">
+                El arte de la gastronomía japonesa.
+            </p>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> Sakura.</span>
+
+                <span data-i18n="demoProject">Proyecto de demostración</span>
+
+                <span>
+                    <span data-i18n="designedBy">Diseñado por</span>
+                    <strong>Adam.dev Studio</strong>
+                </span>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- LIGHTBOX -->
+
+    <dialog class="lightbox" id="lightbox" aria-label="Galería">
+
+        <button type="button" class="lightbox-close" id="lightbox-close"
+            aria-label="Cerrar">×</button>
+
+        <button type="button" class="lightbox-prev" id="lightbox-prev"
+            aria-label="Anterior">‹</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-image" alt="">
+            <p id="lightbox-caption"></p>
+            <span id="lightbox-counter"></span>
+        </div>
+
+        <button type="button" class="lightbox-next" id="lightbox-next"
+            aria-label="Siguiente">›</button>
+
+    </dialog>
+
+    <!-- BACK TO TOP -->
+
+    <button type="button" class="back-to-top" id="back-to-top"
+        aria-label="Volver arriba">↑</button>
+
+</body>
+</html>
